@@ -1,0 +1,4 @@
+# SIM Scanner
+Abra SIM Scanner pelo menu ou instale pelo navegador em contexto seguro compatível. Selecione a campanha no destino da leitura para conferir o posto. Sem campanha a leitura online inicia uma solicitação quando autorizada. Use câmera, foto da galeria, VOID, série ou código SIM exato. Para buscas parciais use Inventário. Se não houver câmera ou HTTPS, selecione a imagem do QR.
+
+Antes da visita, abra a campanha e selecione Baixar campanha. Apenas a última cópia fica disponível offline. Reabra a aplicação pelo endereço inicial, sem depender de um link externo. A fila IndexedDB conserva os formulários salvos e suas imagens. Em caso de conflito revise os dados com conexão antes de confirmar. Não limpe os dados do navegador até zerar a fila. Se a sessão expirar, entre novamente com a mesma conta. Não compartilhar dispositivos. A fila não dispõe de criptografia independente e o navegador pode remover armazenamento sob pressão.

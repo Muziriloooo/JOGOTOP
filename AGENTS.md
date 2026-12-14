@@ -1,0 +1,2 @@
+# Trabalho neste repositório
+Execute na raiz e use o checkout existente. Mantenha testes, demonstração e operação em bases separadas. Nunca inclua .env, data, uploads ou sessões no controle de versão. Confirme as regras da matriz em TASKS.md. Para alterações de campos confira schema.py, domain.py, Forms.tsx, planilhas, relatórios e filtros de permissão. Preserve IDs e histórico. Crie migração Alembic em mudanças estruturais. Rode npm run build, python -m pytest -q e, com Chromium instalado, python e2e.py. Não publique nem conecte o Bitrix24 sem autorização.

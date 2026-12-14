@@ -1,0 +1,4 @@
+# Encaminhamento
+O Bitrix24 continua oficial. Integrações registra mapeamentos de estudo. Os adaptadores de formulário e API recusam execução. Manual prepara texto autorizado e audita a operação. Em Chamados use Copiar para encaminhamento, baixe os anexos e use o processo já autorizado fora do SIM. Registre o número oficial, a OS e o ID Bitrix24 separadamente em Vincular.
+
+A fila persistida é manual. Se o resultado estiver incerto, use Encaminhamento e selecione Resultado incerto. Antes de nova tentativa confira a origem oficial. Vincule o número existente ou registre a conferência e a justificativa antes de recolocar em espera. Não há confirmação remota, geração automática de tickets, reenvio programado, teste de conexão ou armazenamento de credenciais externas. Implementar esses recursos apenas após homologação. Nunca inclua dados pessoais em parâmetros de URL.

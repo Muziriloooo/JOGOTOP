@@ -1,0 +1,6 @@
+# Regras verificáveis
+- O código SIM independe de VOID e série. Alterações cadastrais exigem justificativa. O endereço atual vem do posto, enquanto chamados e atendimentos novos guardam o contexto original.
+- A localização muda ao receber a transferência. Incidentes, leituras e chamados não mudam localização. Uma substituição temporária referencia duas máquinas sem mesclar lançamentos.
+- Uma campanha guarda os IDs esperados na abertura. Cada par campanha e máquina admite uma contagem. Pendência não equivale a perda. Para máquina sem cadastro abra uma divergência no posto e informe as evidências.
+- Cada item financeiro possui uma chave única fornecida pelo administrativo. Utilize número do documento e sequência da linha com identificação do fornecedor. Duas chaves diferentes ainda podem representar a mesma despesa e exigem revisão. O custo efetivo soma Executado, Faturado ou Pago uma vez por item, exceto Insumos. Orçamentos, compromissos e estornos não entram nesse total. Valores usam Decimal ou centavos. O acumulado zero significa ausência de despesas efetivas registradas. O total histórico pode ser incompleto.
+- Reincidência significa dois ou mais atendimentos com o mesmo componente no período. A equipe analisa a causa e decide se repara ou substitui.

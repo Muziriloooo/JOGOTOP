@@ -1,0 +1,6 @@
+# Importações
+Selecione o tipo e baixe o modelo. Use texto desde a origem em VOID, série, CEP, OS e número oficial. Valores numéricos do Excel podem já ter perdido zeros. Use datas AAAA-MM-DD, decimal com vírgula ou ponto e CSV UTF-8 separado por vírgula ou ponto e vírgula. Limite de 1.000 linhas. As fórmulas XLSX são rejeitadas. Sempre confira os dados na prévia.
+
+Importe relacionamentos primeiro conforme MANUAIS. Use IDs ou nomes inequívocos de modelos e postos. No histórico indique o código SIM exato. Registros oficiais antigos não seguem a regra de novas fotos. Não importe solicitações atuais para contornar a validação. Selecione a aba da pasta de trabalho e associe as colunas. Corrija erros na tabela, valide novamente e confirme. Cabeçalhos ignorados não serão processados.
+
+Por padrão o lote é atômico e bloqueia duplicidades identificadas. Ignorar pula cadastros iguais e patrimônio existente. Para atualizar exporte Inventário em Excel, conserve Código SIM e Versão e mapeie só esses dois mais os campos que mudarão. Permitidos descrição, observações, condição, horímetro, localização interna e status exceto baixa. Campos vazios não apagam valores. Versões desatualizadas são rejeitadas. Faça backup antes do lote. Não há desfazer automático em produção.
