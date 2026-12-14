@@ -13,7 +13,7 @@ if not exist "run.py" (echo Extraia o ZIP completo antes de executar. & exit /b 
 set "PYTHON=python"
 py -3.12 -V >nul 2>&1 && set "PYTHON=py -3.12"
 %PYTHON% -c "import sys;sys.exit(sys.version_info[:2] < (3,12))" || (echo Instale Python 3.12 ou superior no PATH. & exit /b 1)
-node -e "process.exit(Number(process.versions.node.split('.')[0])<22)" || (echo Instale Node.js 24 LTS. & exit /b 1)
+node -e "const [major,minor]=process.versions.node.split('.').map(Number); process.exit(major>22 || (major===22 && minor>=12) ? 0 : 1)" || (echo Instale Node.js 24 LTS. & exit /b 1)
 if not exist ".env" copy ".env.example" ".env" >nul
 if not exist ".venv\Scripts\python.exe" %PYTHON% -m venv .venv
 if not exist ".venv\Scripts\python.exe" (echo Falha ao criar ambiente Python. & exit /b 1)
