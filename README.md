@@ -1,5 +1,9 @@
 # SIM · Sistema de Inventário de Maquinário
 
+**Versão nova sem Node.js** — [Abra a pasta SIM e consulte o manual](SIM/README.md). No Windows, use Python 3.12 e execute `SIM/demonstracao.bat` ou `SIM/iniciar.bat`.
+
+## Versão anterior na raiz
+
 Departamento de Manutenção de Maquinário · Grupo Souza Lima
 
 Aplicação local para avaliação com dados fictícios. Sem publicação ou conexão ao Bitrix24. O repositório JOGOTOP inicialmente continha apenas um README. O arquivo SIM-teste.zip, o banco legado e os sete testes originais não estavam disponíveis. Esta implementação nova usa a especificação e as seis capturas fornecidas. Consulte [TASKS](TASKS.md) antes de avaliar o escopo entregue.
